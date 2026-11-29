@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T17:10:21+08:00",
-  "date": "2026-11-28",
+  "updated_at": "2026-11-29T17:04:34+08:00",
+  "date": "2026-11-29",
   "source": "eastmoney + antfund",
   "count": 57,
   "funds": [
@@ -1676,7 +1676,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
-      "company": "天弘基金",
+      "company": "",
       "alipay": "暂停销售",
       "stale": false
     },
