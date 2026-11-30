@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T17:04:34+08:00",
-  "date": "2026-11-29",
+  "updated_at": "2026-11-30T18:14:52+08:00",
+  "date": "2026-11-30",
   "source": "eastmoney + antfund",
-  "count": 57,
+  "count": 59,
   "funds": [
     {
       "code": "096001",
@@ -697,6 +697,59 @@
       "confirm_days": 2,
       "company": "大成基金",
       "alipay": "正常申购",
+      "stale": false
+    },
+    {
+      "code": "031611",
+      "name": "招商纳斯达克100ETF发起式联接(QDII)T",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "",
+      "max_buy": null,
+      "min_buy": null,
+      "fee_mgmt": 0.3,
+      "fee_trustee": 0.15,
+      "fee_sales": 0.2,
+      "fee_annual": 0.65,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": null,
+      "company": "招商基金",
+      "alipay": null,
+      "stale": false
+    },
+    {
+      "code": "032048",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "",
+      "max_buy": null,
+      "min_buy": null,
+      "fee_mgmt": 0.3,
+      "fee_trustee": 0.15,
+      "fee_sales": 0.2,
+      "fee_annual": 0.65,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [],
+      "redeem_free_days": null,
+      "confirm_days": null,
+      "company": "华泰柏瑞基金",
+      "alipay": null,
       "stale": false
     },
     {
@@ -1676,7 +1729,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
-      "company": "",
+      "company": "天弘基金",
       "alipay": "暂停销售",
       "stale": false
     },
