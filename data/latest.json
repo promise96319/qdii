@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T17:31:50+08:00",
-  "date": "2026-12-05",
+  "updated_at": "2026-12-06T17:12:36+08:00",
+  "date": "2026-12-06",
   "source": "eastmoney + antfund",
   "count": 69,
   "funds": [
@@ -774,6 +774,38 @@
       "stale": false
     },
     {
+      "code": "030171",
+      "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "",
+      "max_buy": null,
+      "min_buy": null,
+      "fee_mgmt": 0.3,
+      "fee_trustee": 0.15,
+      "fee_sales": 0.0,
+      "fee_annual": 0.45,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "company": "博时基金",
+      "alipay": null,
+      "stale": false
+    },
+    {
       "code": "032025",
       "name": "南方纳斯达克100指数发起(QDII)T",
       "index": "NDX100",
@@ -806,17 +838,17 @@
       "stale": false
     },
     {
-      "code": "030171",
-      "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
-      "index": "NDX100",
+      "code": "031837",
+      "name": "博时标普500ETF联接T",
+      "index": "SP500",
       "share_class": "-",
       "status": "",
       "max_buy": null,
       "min_buy": null,
-      "fee_mgmt": 0.3,
-      "fee_trustee": 0.15,
-      "fee_sales": 0.15,
-      "fee_annual": 0.6,
+      "fee_mgmt": 0.36,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.0,
+      "fee_annual": 0.56,
       "fee_buy": 0.0,
       "fee_buy_original": null,
       "redeem_tiers": [
@@ -1027,38 +1059,6 @@
       "confirm_days": 2,
       "company": "天弘基金",
       "alipay": "不可售",
-      "stale": false
-    },
-    {
-      "code": "031837",
-      "name": "博时标普500ETF联接T",
-      "index": "SP500",
-      "share_class": "-",
-      "status": "",
-      "max_buy": null,
-      "min_buy": null,
-      "fee_mgmt": 0.36,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.2,
-      "fee_annual": 0.76,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "company": "博时基金",
-      "alipay": null,
       "stale": false
     },
     {
