@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T17:12:36+08:00",
-  "date": "2026-12-06",
+  "updated_at": "2026-12-07T18:14:35+08:00",
+  "date": "2026-12-07",
   "source": "eastmoney + antfund",
   "count": 69,
   "funds": [
@@ -815,8 +815,8 @@
       "min_buy": null,
       "fee_mgmt": 0.3,
       "fee_trustee": 0.15,
-      "fee_sales": 0.1,
-      "fee_annual": 0.55,
+      "fee_sales": 0.0,
+      "fee_annual": 0.45,
       "fee_buy": 0.0,
       "fee_buy_original": null,
       "redeem_tiers": [
