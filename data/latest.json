@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T18:14:35+08:00",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-08T20:07:28+08:00",
+  "date": "2026-12-08",
   "source": "eastmoney + antfund",
   "count": 69,
   "funds": [
@@ -938,7 +938,7 @@
       "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
       "index": "NDX100",
       "share_class": "-",
-      "status": "",
+      "status": "限大额",
       "max_buy": null,
       "min_buy": null,
       "fee_mgmt": 0.3,
@@ -962,7 +962,7 @@
       "redeem_free_days": 7,
       "confirm_days": 2,
       "company": "华泰柏瑞基金",
-      "alipay": null,
+      "alipay": "不可售",
       "stale": false
     },
     {
