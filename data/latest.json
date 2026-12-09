@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T20:07:28+08:00",
-  "date": "2026-12-08",
+  "updated_at": "2026-12-09T21:14:31+08:00",
+  "date": "2026-12-09",
   "source": "eastmoney + antfund",
   "count": 69,
   "funds": [
@@ -839,7 +839,7 @@
     },
     {
       "code": "031837",
-      "name": "博时标普500ETF联接T",
+      "name": "博时标普500ETF联接T(人民币)",
       "index": "SP500",
       "share_class": "-",
       "status": "",
