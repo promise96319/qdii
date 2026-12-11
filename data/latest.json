@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T23:43:59+08:00",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-12T00:52:32+08:00",
+  "date": "2026-12-12",
   "source": "eastmoney + antfund",
   "count": 69,
   "funds": [
@@ -342,6 +342,48 @@
       "confirm_days": 2,
       "company": "摩根基金(中国)",
       "alipay": "正常申购",
+      "stale": false
+    },
+    {
+      "code": "160213",
+      "name": "国泰纳斯达克100指数",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "限大额",
+      "max_buy": 10.0,
+      "min_buy": 10.0,
+      "fee_mgmt": 0.8,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.0,
+      "fee_annual": 1.0,
+      "fee_buy": 0.15,
+      "fee_buy_original": 1.5,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": 365,
+          "rate": 0.5
+        },
+        {
+          "min_days": 365,
+          "max_days": 730,
+          "rate": 0.25
+        },
+        {
+          "min_days": 730,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 730,
+      "confirm_days": 2,
+      "company": "国泰基金",
+      "alipay": "暂停销售",
       "stale": false
     },
     {
@@ -810,7 +852,7 @@
       "name": "南方纳斯达克100指数发起(QDII)T",
       "index": "NDX100",
       "share_class": "-",
-      "status": "",
+      "status": "限大额",
       "max_buy": null,
       "min_buy": null,
       "fee_mgmt": 0.3,
@@ -2009,48 +2051,6 @@
       "redeem_free_days": 7,
       "confirm_days": 2,
       "company": "华安基金",
-      "alipay": "暂停销售",
-      "stale": false
-    },
-    {
-      "code": "160213",
-      "name": "国泰纳斯达克100指数",
-      "index": "NDX100",
-      "share_class": "-",
-      "status": "暂停申购",
-      "max_buy": null,
-      "min_buy": 10.0,
-      "fee_mgmt": 0.8,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.0,
-      "fee_annual": 1.0,
-      "fee_buy": 0.15,
-      "fee_buy_original": 1.5,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": 365,
-          "rate": 0.5
-        },
-        {
-          "min_days": 365,
-          "max_days": 730,
-          "rate": 0.25
-        },
-        {
-          "min_days": 730,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 730,
-      "confirm_days": 2,
-      "company": "国泰基金",
       "alipay": "暂停销售",
       "stale": false
     },
