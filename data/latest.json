@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:52:32+08:00",
+  "updated_at": "2026-12-12T23:53:51+08:00",
   "date": "2026-12-12",
   "source": "eastmoney + antfund",
   "count": 69,
@@ -1169,7 +1169,7 @@
       "redeem_free_days": 7,
       "confirm_days": 2,
       "company": "建信基金",
-      "alipay": null,
+      "alipay": "不可售",
       "stale": false
     },
     {
