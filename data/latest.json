@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T20:46:52+08:00",
-  "date": "2026-12-16",
+  "updated_at": "2026-12-17T15:36:04+08:00",
+  "date": "2026-12-17",
   "source": "eastmoney + antfund",
   "count": 69,
   "funds": [
@@ -277,7 +277,7 @@
       "redeem_free_days": 7,
       "confirm_days": 2,
       "company": "摩根基金(中国)",
-      "alipay": "正常申购",
+      "alipay": "暂停销售",
       "stale": false
     },
     {
@@ -341,7 +341,7 @@
       "redeem_free_days": 7,
       "confirm_days": 2,
       "company": "摩根基金(中国)",
-      "alipay": "正常申购",
+      "alipay": "暂停销售",
       "stale": false
     },
     {
