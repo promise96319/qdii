@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:58:33+08:00",
-  "date": "2026-12-18",
+  "updated_at": "2026-12-19T14:44:59+08:00",
+  "date": "2026-12-19",
   "source": "eastmoney + antfund",
   "count": 69,
   "funds": [
@@ -573,7 +573,7 @@
     },
     {
       "code": "270042",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+      "name": "广发纳指100ETF联接人民币(QDII)A",
       "index": "NDX100",
       "share_class": "A",
       "status": "限大额",
@@ -615,7 +615,7 @@
     },
     {
       "code": "006479",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+      "name": "广发纳指100ETF联接人民币(QDII)C",
       "index": "NDX100",
       "share_class": "C",
       "status": "限大额",
@@ -738,7 +738,7 @@
       "redeem_free_days": 7,
       "confirm_days": 2,
       "company": "华安基金",
-      "alipay": null,
+      "alipay": "不可售",
       "stale": false
     },
     {
@@ -746,7 +746,7 @@
       "name": "天弘纳斯达克100指数发起(QDII)T",
       "index": "NDX100",
       "share_class": "-",
-      "status": "开放申购",
+      "status": "限大额",
       "max_buy": null,
       "min_buy": null,
       "fee_mgmt": 0.3,
@@ -874,7 +874,7 @@
       "name": "天弘标普500发起(QDII-FOF)T",
       "index": "SP500",
       "share_class": "-",
-      "status": "开放申购",
+      "status": "限大额",
       "max_buy": null,
       "min_buy": null,
       "fee_mgmt": 0.36,
@@ -1832,7 +1832,7 @@
     },
     {
       "code": "030959",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)T",
+      "name": "广发纳指100ETF联接(QDII)人民币T",
       "index": "NDX100",
       "share_class": "-",
       "status": "暂停申购",
